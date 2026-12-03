@@ -171,7 +171,7 @@ def inspect(pdf_path: Path, docx_path: Path, exp_path: Path) -> dict:
     s2 = [pages[v.n].blank if v.n < N else False for v in parts_pages]
     check("S2 blank verso after each part page", all(s2), f"{sum(s2)}/{len(s2)}")
     if exp.get("intentional_blank_after") == ["Copyright"]:
-        cp = next((p for p in pages if "allrightsreserved" in norm(p.body_text)), None)
+        cp = next((p for p in pages if "releasedunderthemitlicence" in norm(p.body_text)), None)
         ok = cp is not None and not cp.recto and cp.n + 2 <= N and pages[cp.n].blank and pages[cp.n + 1].blank
         check("S5 intentional blank page after the copyright verso (blank recto + blank verso)", ok, f"copyright on p{cp.n if cp else '?'}")
 

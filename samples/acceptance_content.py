@@ -135,7 +135,7 @@ def book() -> list[tuple[str, list]]:
     add("Subtitle", SUBTITLE)
     add("Author", AUTHOR)
     add("Publisher", PUBLISHER)
-    add("Copyright", f"Copyright © 2026 {AUTHOR}. All rights reserved.")
+    add("Copyright", f"Copyright © 2026 {AUTHOR}, a fictional author. This sample text is part of Quire and is released under the MIT licence.")
     add("Copyright", "This is a sample manuscript written to test the Quire publishing system. All characters, places, songs and events are invented; any resemblance to real people or places is coincidental.")
     add("Copyright", f"First sample edition. Typeset by Quire. Published by {PUBLISHER}.")
     add("Blank Page", "")  # after the copyright verso: observable as an extra blank recto (S5)
@@ -182,7 +182,7 @@ def book() -> list[tuple[str, list]]:
                     add("Lyric", "")
                 for line in stanza:
                     add("Lyric", line)
-            add("Lyric Credit", "Traditional, as altered by the Port Wren Ferry Choir")
+            add("Lyric Credit", "Words and music by the Port Wren Ferry Choir")
             add("Body Text", "Nobody clapped. On the night boat, you showed approval by humming the last line again.")
         if n == 12:  # a stanza longer than 12 lines may break between lines (L5)
             add("Body Text", "The counting song had sixteen lines and no chorus, which was exactly how the children liked it.")

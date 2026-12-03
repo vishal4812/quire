@@ -4,3 +4,4 @@ spike/.fontcache/
 *.aux
 *.log
 .pytest_cache/
+spike/results/*.pdf

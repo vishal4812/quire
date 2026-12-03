@@ -42,7 +42,7 @@ python3 spike/make_images.py             # side-by-side page images
 python3 spike/tex_security_check.py      # TeX escaping and sandbox checks
 ```
 
-Requires Python 3.13 with python-docx, fontTools, pdfplumber, pypdf, ReportLab and Pillow; TeX Live with XeLaTeX, fontspec, microtype, fancyhdr and emptypage; TeX Gyre Pagella; and poppler-utils.
+Requires Python 3.12 or later with python-docx, fontTools, pdfplumber, pypdf, ReportLab and Pillow; TeX Live with XeLaTeX, fontspec, microtype, fancyhdr and emptypage; TeX Gyre Pagella; and poppler-utils.
 
 ## Next task
 
@@ -55,4 +55,4 @@ Milestone 2: the DOCX reader, validator (error and warning codes from the style 
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE). Third-party components and fonts: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
