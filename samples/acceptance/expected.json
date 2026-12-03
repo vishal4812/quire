@@ -1,0 +1,565 @@
+{
+  "title": "The Night Ferry Songbook",
+  "author": "Elin Varga",
+  "front_matter_sections": [
+    "A Note on the Songs"
+  ],
+  "back_matter_sections": [
+    "Acknowledgements",
+    "About the Author"
+  ],
+  "parts": [
+    {
+      "number": "Part One",
+      "title": "The Harbour",
+      "chapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "number": "Part Two",
+      "title": "The Crossing",
+      "chapters": [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    },
+    {
+      "number": "Part Three",
+      "title": "The Far Shore",
+      "chapters": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "index": 1,
+      "number": "Chapter One",
+      "title": "The Last Boat",
+      "running_head": null,
+      "running_head_expected": "The Last Boat"
+    },
+    {
+      "index": 2,
+      "number": "Chapter Two",
+      "title": "Lamps on the Quay",
+      "running_head": null,
+      "running_head_expected": "Lamps on the Quay"
+    },
+    {
+      "index": 3,
+      "number": "Chapter Three",
+      "title": "Mrs Halloran's List",
+      "running_head": null,
+      "running_head_expected": "Mrs Halloran's List"
+    },
+    {
+      "index": 4,
+      "number": "Chapter Four",
+      "title": "The Waiting Room Choir",
+      "running_head": null,
+      "running_head_expected": "The Waiting Room Choir"
+    },
+    {
+      "index": 5,
+      "number": "Chapter Five",
+      "title": "Herring and Hymns",
+      "running_head": null,
+      "running_head_expected": "Herring and Hymns"
+    },
+    {
+      "index": 6,
+      "number": "Chapter Six",
+      "title": "Three Bells",
+      "running_head": null,
+      "running_head_expected": "Three Bells"
+    },
+    {
+      "index": 7,
+      "number": "Chapter Seven",
+      "title": "A Ticket Folded Small",
+      "running_head": null,
+      "running_head_expected": "A Ticket Folded Small"
+    },
+    {
+      "index": 8,
+      "number": "Chapter Eight",
+      "title": "Fog Horn in A Minor",
+      "running_head": null,
+      "running_head_expected": "Fog Horn in A Minor"
+    },
+    {
+      "index": 9,
+      "number": "Chapter Nine",
+      "title": "The Painted Hull",
+      "running_head": null,
+      "running_head_expected": "The Painted Hull"
+    },
+    {
+      "index": 10,
+      "number": "Chapter Ten",
+      "title": "Customs and Excise",
+      "running_head": null,
+      "running_head_expected": "Customs and Excise"
+    },
+    {
+      "index": 11,
+      "number": "Chapter Eleven",
+      "title": "What the Tide Said",
+      "running_head": null,
+      "running_head_expected": "What the Tide Said"
+    },
+    {
+      "index": 12,
+      "number": "Chapter Twelve",
+      "title": "The Lighthouse Gramophone",
+      "running_head": null,
+      "running_head_expected": "The Lighthouse Gramophone"
+    },
+    {
+      "index": 13,
+      "number": "Chapter Thirteen",
+      "title": "Rehearsal in the Rain",
+      "running_head": null,
+      "running_head_expected": "Rehearsal in the Rain"
+    },
+    {
+      "index": 14,
+      "number": "Chapter Fourteen",
+      "title": "Leaving, Again",
+      "running_head": null,
+      "running_head_expected": "Leaving, Again"
+    },
+    {
+      "index": 15,
+      "number": "Chapter Fifteen",
+      "title": "In Which the Ferry Master Explains, at Considerable Length and to Nobody in Particular, Why the Night Boat Never Leaves on Time",
+      "running_head": null,
+      "running_head_expected": "In Which the Ferry Master Explains, at…"
+    },
+    {
+      "index": 16,
+      "number": "Chapter Sixteen",
+      "title": "The Engine Stops",
+      "running_head": null,
+      "running_head_expected": "The Engine Stops"
+    },
+    {
+      "index": 17,
+      "number": "Chapter Seventeen",
+      "title": "A Song Nobody Admits to Knowing",
+      "running_head": null,
+      "running_head_expected": "A Song Nobody Admits to Knowing"
+    },
+    {
+      "index": 18,
+      "number": "Chapter Eighteen",
+      "title": "Strawberries and Diesel",
+      "running_head": null,
+      "running_head_expected": "Strawberries and Diesel"
+    },
+    {
+      "index": 19,
+      "number": "Chapter Nineteen",
+      "title": "The Long and Patient Disagreement Between the Harbour Wall and the Sea, as Recorded by the Choir",
+      "running_head": "The Harbour Wall and the Sea",
+      "running_head_expected": "The Harbour Wall and the Sea"
+    },
+    {
+      "index": 20,
+      "number": "Chapter Twenty",
+      "title": "Halfway",
+      "running_head": null,
+      "running_head_expected": "Halfway"
+    },
+    {
+      "index": 21,
+      "number": "Chapter Twenty-one",
+      "title": "The Stubborn Star",
+      "running_head": null,
+      "running_head_expected": "The Stubborn Star"
+    },
+    {
+      "index": 22,
+      "number": "Chapter Twenty-two",
+      "title": "Brass and Cold Hands",
+      "running_head": null,
+      "running_head_expected": "Brass and Cold Hands"
+    },
+    {
+      "index": 23,
+      "number": "Chapter Twenty-three",
+      "title": "The Missing Island",
+      "running_head": null,
+      "running_head_expected": "The Missing Island"
+    },
+    {
+      "index": 24,
+      "number": "Chapter Twenty-four",
+      "title": "Below Deck",
+      "running_head": null,
+      "running_head_expected": "Below Deck"
+    },
+    {
+      "index": 25,
+      "number": "Chapter Twenty-five",
+      "title": "Moonlight Road",
+      "running_head": null,
+      "running_head_expected": "Moonlight Road"
+    },
+    {
+      "index": 26,
+      "number": "Chapter Twenty-six",
+      "title": "The Second Verse",
+      "running_head": null,
+      "running_head_expected": "The Second Verse"
+    },
+    {
+      "index": 27,
+      "number": "Chapter Twenty-seven",
+      "title": "Sunday on the Pier",
+      "running_head": null,
+      "running_head_expected": "Sunday on the Pier"
+    },
+    {
+      "index": 28,
+      "number": "Chapter Twenty-eight",
+      "title": "Arrival",
+      "running_head": null,
+      "running_head_expected": "Arrival"
+    },
+    {
+      "index": 29,
+      "number": "Chapter Twenty-nine",
+      "title": "The Far Quay",
+      "running_head": null,
+      "running_head_expected": "The Far Quay"
+    },
+    {
+      "index": 30,
+      "number": "Chapter Thirty",
+      "title": "Strangers with Familiar Songs",
+      "running_head": null,
+      "running_head_expected": "Strangers with Familiar Songs"
+    },
+    {
+      "index": 31,
+      "number": "Chapter Thirty-one",
+      "title": "A Map of Small Mercies",
+      "running_head": null,
+      "running_head_expected": "A Map of Small Mercies"
+    },
+    {
+      "index": 32,
+      "number": "Chapter Thirty-two",
+      "title": "The Return Ticket",
+      "running_head": null,
+      "running_head_expected": "The Return Ticket"
+    },
+    {
+      "index": 33,
+      "number": "Chapter Thirty-three",
+      "title": "Ada's Solo",
+      "running_head": null,
+      "running_head_expected": "Ada's Solo"
+    },
+    {
+      "index": 34,
+      "number": "Chapter Thirty-four",
+      "title": "The Winter It Froze",
+      "running_head": null,
+      "running_head_expected": "The Winter It Froze"
+    },
+    {
+      "index": 35,
+      "number": "Chapter Thirty-five",
+      "title": "Letters Never Sent",
+      "running_head": null,
+      "running_head_expected": "Letters Never Sent"
+    },
+    {
+      "index": 36,
+      "number": "Chapter Thirty-six",
+      "title": "The Ferry Master's Chalk",
+      "running_head": null,
+      "running_head_expected": "The Ferry Master's Chalk"
+    },
+    {
+      "index": 37,
+      "number": "Chapter Thirty-seven",
+      "title": "Lost Property",
+      "running_head": null,
+      "running_head_expected": "Lost Property"
+    },
+    {
+      "index": 38,
+      "number": "Chapter Thirty-eight",
+      "title": "Night Crossing, Slowly",
+      "running_head": null,
+      "running_head_expected": "Night Crossing, Slowly"
+    },
+    {
+      "index": 39,
+      "number": "Chapter Thirty-nine",
+      "title": "The Last Rehearsal",
+      "running_head": null,
+      "running_head_expected": "The Last Rehearsal"
+    },
+    {
+      "index": 40,
+      "number": "Chapter Forty",
+      "title": "Every Song About Leaving",
+      "running_head": null,
+      "running_head_expected": "Every Song About Leaving"
+    },
+    {
+      "index": 41,
+      "number": "Chapter Forty-one",
+      "title": "Harbour Lights, Reprise",
+      "running_head": null,
+      "running_head_expected": "Harbour Lights, Reprise"
+    },
+    {
+      "index": 42,
+      "number": "Chapter Forty-two",
+      "title": "Home Is a Tide",
+      "running_head": null,
+      "running_head_expected": "Home Is a Tide"
+    }
+  ],
+  "intentional_blank_pages": 1,
+  "intentional_blank_after": [
+    "Copyright"
+  ],
+  "lyric_lines": [
+    {
+      "chapter": 4,
+      "stanza": 1,
+      "indent": 1,
+      "text": "The night boat waits for no one,"
+    },
+    {
+      "chapter": 4,
+      "stanza": 1,
+      "indent": 1,
+      "text": "and no one waits for her;"
+    },
+    {
+      "chapter": 4,
+      "stanza": 1,
+      "indent": 1,
+      "text": "we sing her out past the harbour wall"
+    },
+    {
+      "chapter": 4,
+      "stanza": 1,
+      "indent": 2,
+      "text": "where the lamps begin to blur."
+    },
+    {
+      "chapter": 4,
+      "stanza": 2,
+      "indent": 0,
+      "text": "Row, row, the chart is wrong,"
+    },
+    {
+      "chapter": 4,
+      "stanza": 2,
+      "indent": 1,
+      "text": "the island's gone below,"
+    },
+    {
+      "chapter": 4,
+      "stanza": 2,
+      "indent": 0,
+      "text": "but every verse we never wrote"
+    },
+    {
+      "chapter": 4,
+      "stanza": 2,
+      "indent": 1,
+      "text": "is written on the snow."
+    },
+    {
+      "chapter": 4,
+      "stanza": 3,
+      "indent": 1,
+      "text": "So here's to the bell that still means something,"
+    },
+    {
+      "chapter": 4,
+      "stanza": 3,
+      "indent": 1,
+      "text": "to the rope and the rain and the tide that keeps time better than any clock that ever hung in the waiting room,"
+    },
+    {
+      "chapter": 4,
+      "stanza": 3,
+      "indent": 2,
+      "text": "and here's to us, who stayed."
+    },
+    {
+      "chapter": 8,
+      "stanza": 4,
+      "indent": 0,
+      "text": "Low note, long note,"
+    },
+    {
+      "chapter": 8,
+      "stanza": 4,
+      "indent": 0,
+      "text": "answer from the shore;"
+    },
+    {
+      "chapter": 8,
+      "stanza": 4,
+      "indent": 1,
+      "text": "somebody's coming home tonight"
+    },
+    {
+      "chapter": 8,
+      "stanza": 4,
+      "indent": 2,
+      "text": "who's never come before."
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "Count the lamps from the slipway down:"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the baker, one for the town,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the gulls and one for the bell,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the sailor who never could tell"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 1,
+      "text": "if the light that he followed was home or was sea,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 1,
+      "text": "one for my mother and one left for me,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the ferry, one for the quay,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the choir that sings out of key,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the chart with its island of ghosts,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the teacups, one for the toasts,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 1,
+      "text": "one for the winter the harbour went white,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 1,
+      "text": "one for the passengers lost in the night,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the fog and one for the horn,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the morning the songbook was born,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 0,
+      "text": "one for the tide and one for the stone,"
+    },
+    {
+      "chapter": 12,
+      "stanza": 5,
+      "indent": 1,
+      "text": "and the last one, the last one, the last one: alone."
+    }
+  ],
+  "stanza_breaks": 2,
+  "word_count": 27042,
+  "characters": " !'*,-.01256:;ABCDEFGHIKLMNOPQRSTUVWZabcdefghijklmnopqrstuvwxyz©Çáäçéêíóúýăąćčďęěğłńňřśšťũůźżžưặếềớ—“”„",
+  "contents_entries": 48
+}

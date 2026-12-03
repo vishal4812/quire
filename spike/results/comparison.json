@@ -1,0 +1,604 @@
+{
+  "versions": {
+    "python": "3.13.18",
+    "xetex": "XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023/Debian)",
+    "reportlab": "5.0.1",
+    "cpu": "2 vCPU",
+    "lualatex": "not runnable here: luaotfload (package texlive-luatex) is not installed and installs are blocked"
+  },
+  "engines": [
+    {
+      "engine": "xelatex",
+      "build": {
+        "engine": "xelatex",
+        "passes": 2,
+        "seconds": 2.43,
+        "overfull_boxes": 0,
+        "underfull_boxes": 2
+      },
+      "rebuild": {
+        "engine": "xelatex",
+        "passes": 2,
+        "seconds": 3.17,
+        "overfull_boxes": 0,
+        "underfull_boxes": 2
+      },
+      "identical_rebuild": true,
+      "sha256": "c680be031832a2b9ed92ef67ce8d034e9fafb7094339c770cfe0805a7e423d04",
+      "bytes": 224212,
+      "checks_passed": 32,
+      "checks_total": 32,
+      "failed": [],
+      "metrics": {
+        "pages": 142,
+        "blank_pages": 27,
+        "contents_pages": 2,
+        "fonts": [
+          {
+            "name": "SBVOXY+TeXGyrePagella-Regular-Identity-H",
+            "type": "CID Type 0C Identity-H",
+            "emb": "yes",
+            "sub": "yes"
+          },
+          {
+            "name": "TPPVWJ+TeXGyrePagella-Italic-Identity-H",
+            "type": "CID Type 0C Identity-H",
+            "emb": "yes",
+            "sub": "yes"
+          },
+          {
+            "name": "MDFKQR+TeXGyrePagella-Bold-Identity-H",
+            "type": "CID Type 0C Identity-H",
+            "emb": "yes",
+            "sub": "yes"
+          }
+        ],
+        "metadata": {
+          "/Creator": " XeTeX output 2026.11.16:0000",
+          "/Producer": "xdvipdfmx (20220710)",
+          "/CreationDate": "D:20261116000000-00'00'"
+        },
+        "word_space_em": {
+          "median": 0.27,
+          "p95": 0.38,
+          "p99": 0.442,
+          "max": 1.309
+        },
+        "loose_lines": 0,
+        "hyphenated_lines": 143
+      },
+      "checks": [
+        {
+          "rule": "G1 page size 432×648 pt",
+          "ok": true,
+          "detail": "142 pages",
+          "heuristic": false
+        },
+        {
+          "rule": "B4 even page count",
+          "ok": true,
+          "detail": "142 pages",
+          "heuristic": false
+        },
+        {
+          "rule": "B3 at most 4 consecutive blank pages (10 at the end)",
+          "ok": true,
+          "detail": "longest inner run 2, trailing 1",
+          "heuristic": false
+        },
+        {
+          "rule": "Structure: every part, chapter and section opening found",
+          "ok": true,
+          "detail": "48 openings",
+          "heuristic": false
+        },
+        {
+          "rule": "S1–S4 openings and part pages on rectos",
+          "ok": true,
+          "detail": "all on rectos",
+          "heuristic": false
+        },
+        {
+          "rule": "H3 no running head on opening pages",
+          "ok": true,
+          "detail": "",
+          "heuristic": false
+        },
+        {
+          "rule": "F1 drop folio centred on opening pages",
+          "ok": true,
+          "detail": "45/45 have a centred drop folio",
+          "heuristic": false
+        },
+        {
+          "rule": "H3/F1 part pages carry no head or folio",
+          "ok": true,
+          "detail": "",
+          "heuristic": false
+        },
+        {
+          "rule": "S2 blank verso after each part page",
+          "ok": true,
+          "detail": "3/3",
+          "heuristic": false
+        },
+        {
+          "rule": "S5 intentional blank page after the copyright verso (blank recto + blank verso)",
+          "ok": true,
+          "detail": "copyright on p4",
+          "heuristic": false
+        },
+        {
+          "rule": "F2 roman folios equal the physical page in front matter",
+          "ok": true,
+          "detail": "3 roman folios",
+          "heuristic": false
+        },
+        {
+          "rule": "F2 arabic folios sequential from 1",
+          "ok": true,
+          "detail": "offsets [14]; page 1 is physical p15",
+          "heuristic": false
+        },
+        {
+          "rule": "F3 odd folios on rectos",
+          "ok": true,
+          "detail": "",
+          "heuristic": false
+        },
+        {
+          "rule": "F1 folio at the outside edge of every running-head page",
+          "ok": true,
+          "detail": "missing on []",
+          "heuristic": false
+        },
+        {
+          "rule": "B1 blank pages carry no head or folio",
+          "ok": true,
+          "detail": "pages with only a head/folio: []",
+          "heuristic": false
+        },
+        {
+          "rule": "H1/H2 running heads match (shortened titles end in …)",
+          "ok": true,
+          "detail": "all match",
+          "heuristic": false
+        },
+        {
+          "rule": "C1 contents entry count",
+          "ok": true,
+          "detail": "48 entries, expected 48",
+          "heuristic": false
+        },
+        {
+          "rule": "C4 contents continuation pages headed 'Contents'",
+          "ok": true,
+          "detail": "1 continuation pages",
+          "heuristic": false
+        },
+        {
+          "rule": "C3 contents page numbers are the final page numbers",
+          "ok": true,
+          "detail": "all 48 correct",
+          "heuristic": false
+        },
+        {
+          "rule": "L1 every lyric line starts an output line",
+          "ok": true,
+          "detail": "31 lines",
+          "heuristic": false
+        },
+        {
+          "rule": "L2 lyric indents 1.5 em per level",
+          "ok": true,
+          "detail": "all within 2.5 pt",
+          "heuristic": false
+        },
+        {
+          "rule": "L3 wrapped lyric lines hang 2 em",
+          "ok": true,
+          "detail": "ok",
+          "heuristic": false
+        },
+        {
+          "rule": "L1 wrapped lyric lines are ragged, not justified",
+          "ok": true,
+          "detail": "ok",
+          "heuristic": true
+        },
+        {
+          "rule": "L5 stanzas of up to 12 lines on one page",
+          "ok": true,
+          "detail": "5 stanzas",
+          "heuristic": false
+        },
+        {
+          "rule": "Q-text every manuscript paragraph present, in order",
+          "ok": true,
+          "detail": "480 paragraphs",
+          "heuristic": false
+        },
+        {
+          "rule": "G2 body text inside the text block (±2 pt)",
+          "ok": true,
+          "detail": "0 glyphs outside, worst ",
+          "heuristic": false
+        },
+        {
+          "rule": "T6/KDP smallest text ≥ 7 pt",
+          "ok": true,
+          "detail": "7.32 pt",
+          "heuristic": false
+        },
+        {
+          "rule": "P1 all fonts embedded",
+          "ok": true,
+          "detail": "3 fonts; types ['Identity-H']",
+          "heuristic": false
+        },
+        {
+          "rule": "P2 no bookmarks, annotations, forms or encryption",
+          "ok": true,
+          "detail": "annots 0, outlines False, forms False, encrypted False",
+          "heuristic": false
+        },
+        {
+          "rule": "T1 no more than 2 consecutive hyphenated lines",
+          "ok": true,
+          "detail": "0 ladders of 3+, 143 hyphenated lines",
+          "heuristic": true
+        },
+        {
+          "rule": "T2 no widows (paragraph's last line alone at a page top)",
+          "ok": true,
+          "detail": "pages []",
+          "heuristic": true
+        },
+        {
+          "rule": "T2 no orphans (paragraph's first line alone at a page foot)",
+          "ok": true,
+          "detail": "pages []",
+          "heuristic": true
+        }
+      ],
+      "scaled": {
+        "pages": 382,
+        "seconds": 5.5,
+        "passes": 2
+      }
+    },
+    {
+      "engine": "reportlab",
+      "build": {
+        "engine": "reportlab",
+        "passes": 2,
+        "seconds": 0.75
+      },
+      "rebuild": {
+        "engine": "reportlab",
+        "passes": 2,
+        "seconds": 0.94
+      },
+      "identical_rebuild": true,
+      "sha256": "994093c3ac18550dfc9d087f76398ecdf06a43913fb1b3e8071fafdc9c5815c2",
+      "bytes": 228416,
+      "checks_passed": 32,
+      "checks_total": 32,
+      "failed": [],
+      "metrics": {
+        "pages": 142,
+        "blank_pages": 26,
+        "contents_pages": 2,
+        "fonts": [
+          {
+            "name": "AAAAAA+TeXGyrePagella-Regular",
+            "type": "TrueType WinAnsi",
+            "emb": "yes",
+            "sub": "yes"
+          },
+          {
+            "name": "AAAAAA+TeXGyrePagella-Italic",
+            "type": "TrueType WinAnsi",
+            "emb": "yes",
+            "sub": "yes"
+          },
+          {
+            "name": "AAAAAA+TeXGyrePagella-Bold",
+            "type": "TrueType WinAnsi",
+            "emb": "yes",
+            "sub": "yes"
+          }
+        ],
+        "metadata": {
+          "/Author": "Elin Varga",
+          "/CreationDate": "D:20000101000000+00'00'",
+          "/Creator": "Quire spike (ReportLab)",
+          "/Keywords": "",
+          "/ModDate": "D:20000101000000+00'00'",
+          "/Producer": "ReportLab PDF Library - (opensource)",
+          "/Subject": "(unspecified)",
+          "/Title": "The Night Ferry Songbook",
+          "/Trapped": "/False"
+        },
+        "word_space_em": {
+          "median": 0.344,
+          "p95": 0.609,
+          "p99": 0.742,
+          "max": 1.532
+        },
+        "loose_lines": 169,
+        "hyphenated_lines": 0
+      },
+      "checks": [
+        {
+          "rule": "G1 page size 432×648 pt",
+          "ok": true,
+          "detail": "142 pages",
+          "heuristic": false
+        },
+        {
+          "rule": "B4 even page count",
+          "ok": true,
+          "detail": "142 pages",
+          "heuristic": false
+        },
+        {
+          "rule": "B3 at most 4 consecutive blank pages (10 at the end)",
+          "ok": true,
+          "detail": "longest inner run 2, trailing 1",
+          "heuristic": false
+        },
+        {
+          "rule": "Structure: every part, chapter and section opening found",
+          "ok": true,
+          "detail": "48 openings",
+          "heuristic": false
+        },
+        {
+          "rule": "S1–S4 openings and part pages on rectos",
+          "ok": true,
+          "detail": "all on rectos",
+          "heuristic": false
+        },
+        {
+          "rule": "H3 no running head on opening pages",
+          "ok": true,
+          "detail": "",
+          "heuristic": false
+        },
+        {
+          "rule": "F1 drop folio centred on opening pages",
+          "ok": true,
+          "detail": "45/45 have a centred drop folio",
+          "heuristic": false
+        },
+        {
+          "rule": "H3/F1 part pages carry no head or folio",
+          "ok": true,
+          "detail": "",
+          "heuristic": false
+        },
+        {
+          "rule": "S2 blank verso after each part page",
+          "ok": true,
+          "detail": "3/3",
+          "heuristic": false
+        },
+        {
+          "rule": "S5 intentional blank page after the copyright verso (blank recto + blank verso)",
+          "ok": true,
+          "detail": "copyright on p4",
+          "heuristic": false
+        },
+        {
+          "rule": "F2 roman folios equal the physical page in front matter",
+          "ok": true,
+          "detail": "3 roman folios",
+          "heuristic": false
+        },
+        {
+          "rule": "F2 arabic folios sequential from 1",
+          "ok": true,
+          "detail": "offsets [14]; page 1 is physical p15",
+          "heuristic": false
+        },
+        {
+          "rule": "F3 odd folios on rectos",
+          "ok": true,
+          "detail": "",
+          "heuristic": false
+        },
+        {
+          "rule": "F1 folio at the outside edge of every running-head page",
+          "ok": true,
+          "detail": "missing on []",
+          "heuristic": false
+        },
+        {
+          "rule": "B1 blank pages carry no head or folio",
+          "ok": true,
+          "detail": "pages with only a head/folio: []",
+          "heuristic": false
+        },
+        {
+          "rule": "H1/H2 running heads match (shortened titles end in …)",
+          "ok": true,
+          "detail": "all match",
+          "heuristic": false
+        },
+        {
+          "rule": "C1 contents entry count",
+          "ok": true,
+          "detail": "48 entries, expected 48",
+          "heuristic": false
+        },
+        {
+          "rule": "C4 contents continuation pages headed 'Contents'",
+          "ok": true,
+          "detail": "1 continuation pages",
+          "heuristic": false
+        },
+        {
+          "rule": "C3 contents page numbers are the final page numbers",
+          "ok": true,
+          "detail": "all 48 correct",
+          "heuristic": false
+        },
+        {
+          "rule": "L1 every lyric line starts an output line",
+          "ok": true,
+          "detail": "31 lines",
+          "heuristic": false
+        },
+        {
+          "rule": "L2 lyric indents 1.5 em per level",
+          "ok": true,
+          "detail": "all within 2.5 pt",
+          "heuristic": false
+        },
+        {
+          "rule": "L3 wrapped lyric lines hang 2 em",
+          "ok": true,
+          "detail": "ok",
+          "heuristic": false
+        },
+        {
+          "rule": "L1 wrapped lyric lines are ragged, not justified",
+          "ok": true,
+          "detail": "ok",
+          "heuristic": true
+        },
+        {
+          "rule": "L5 stanzas of up to 12 lines on one page",
+          "ok": true,
+          "detail": "5 stanzas",
+          "heuristic": false
+        },
+        {
+          "rule": "Q-text every manuscript paragraph present, in order",
+          "ok": true,
+          "detail": "480 paragraphs",
+          "heuristic": false
+        },
+        {
+          "rule": "G2 body text inside the text block (±2 pt)",
+          "ok": true,
+          "detail": "0 glyphs outside, worst ",
+          "heuristic": false
+        },
+        {
+          "rule": "T6/KDP smallest text ≥ 7 pt",
+          "ok": true,
+          "detail": "8.0 pt",
+          "heuristic": false
+        },
+        {
+          "rule": "P1 all fonts embedded",
+          "ok": true,
+          "detail": "3 fonts; types ['WinAnsi']",
+          "heuristic": false
+        },
+        {
+          "rule": "P2 no bookmarks, annotations, forms or encryption",
+          "ok": true,
+          "detail": "annots 0, outlines False, forms False, encrypted False",
+          "heuristic": false
+        },
+        {
+          "rule": "T1 no more than 2 consecutive hyphenated lines",
+          "ok": true,
+          "detail": "0 ladders of 3+, 0 hyphenated lines",
+          "heuristic": true
+        },
+        {
+          "rule": "T2 no widows (paragraph's last line alone at a page top)",
+          "ok": true,
+          "detail": "pages []",
+          "heuristic": true
+        },
+        {
+          "rule": "T2 no orphans (paragraph's first line alone at a page foot)",
+          "ok": true,
+          "detail": "pages []",
+          "heuristic": true
+        }
+      ],
+      "scaled": {
+        "pages": 382,
+        "seconds": 1.91,
+        "passes": 2
+      }
+    }
+  ],
+  "fault_injection": [
+    {
+      "fault": "chapters may start on versos",
+      "expected_failure": "S1–S4 openings and part pages on rectos",
+      "caught": true,
+      "all_failures": [
+        "S1–S4 openings and part pages on rectos",
+        "S2 blank verso after each part page",
+        "S5 intentional blank page after the copyright verso (blank recto + blank verso)"
+      ]
+    },
+    {
+      "fault": "contents built in one pass (stale numbers)",
+      "expected_failure": "C3 contents page numbers are the final page numbers",
+      "caught": true,
+      "all_failures": [
+        "C1 contents entry count",
+        "C3 contents page numbers are the final page numbers"
+      ]
+    },
+    {
+      "fault": "lyric indent lost (\\raggedright after \\leftskip)",
+      "expected_failure": "L2 lyric indents 1.5 em per level",
+      "caught": true,
+      "all_failures": [
+        "L2 lyric indents 1.5 em per level"
+      ]
+    },
+    {
+      "fault": "lyrics justified (no \\raggedright)",
+      "expected_failure": "L1 wrapped lyric lines are ragged, not justified",
+      "caught": true,
+      "all_failures": [
+        "L1 wrapped lyric lines are ragged, not justified"
+      ]
+    },
+    {
+      "fault": "running head on blank pages",
+      "expected_failure": "B1 blank pages carry no head or folio",
+      "caught": true,
+      "all_failures": [
+        "S2 blank verso after each part page",
+        "B1 blank pages carry no head or folio"
+      ]
+    },
+    {
+      "fault": "verso head shows the title",
+      "expected_failure": "H1/H2 running heads match (shortened titles end in …)",
+      "caught": true,
+      "all_failures": [
+        "H1/H2 running heads match (shortened titles end in …)"
+      ]
+    },
+    {
+      "fault": "text runs into the margin",
+      "expected_failure": "G2 body text inside the text block (±2 pt)",
+      "caught": true,
+      "all_failures": [
+        "G2 body text inside the text block (±2 pt)"
+      ]
+    },
+    {
+      "fault": "a paragraph dropped",
+      "expected_failure": "Q-text every manuscript paragraph present, in order",
+      "caught": true,
+      "all_failures": [
+        "Q-text every manuscript paragraph present, in order"
+      ]
+    }
+  ],
+  "elapsed_seconds": 67.2
+}
